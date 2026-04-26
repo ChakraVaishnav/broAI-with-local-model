@@ -31,7 +31,17 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.*
 .env*.local
+
+# history files
+.history/
+*.history
+*.history.*
+.bash_history
+.zsh_history
+.node_repl_history
 
 # typescript
 *.tsbuildinfo
